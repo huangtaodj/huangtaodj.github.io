@@ -42,7 +42,7 @@ var urls=[
 	'heghkknp.cc',
 ];                                                                                                                  
 
-var JumpPage="https://huangtaod.com";
+var JumpPage="https://huangtaof.com";
 
 var newestUrls = [];
 
